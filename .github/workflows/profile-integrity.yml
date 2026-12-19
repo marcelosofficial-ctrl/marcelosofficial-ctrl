@@ -34,8 +34,10 @@ jobs:
 
           grep -q 'CRASHSCOPE' README.md
           grep -q '266 / 266 automated .NET tests' README.md
+          grep -q '50098239609' README.md
           grep -q 'EASYFLIX' README.md
           grep -q '219 automated tests' README.md
+          grep -q '50095442710' README.md
           grep -q 'REVDEV' README.md
           grep -q 'Development status only. Not a public release.' README.md
           grep -q 'VEKTORDECK' README.md

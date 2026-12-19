@@ -147,6 +147,8 @@ Local-first Windows crash diagnostics for games, hardware testing and GPU-heavy 
 
 **266 / 266 automated .NET tests · 1.2.0 public**
 
+[Public Windows CI, 17 December 2026](https://github.com/marcelosofficial-ctrl/CrashScope/actions/runs/50098239609): 266 tests and the portable smoke check passed.
+
 Event Log + WER correlation · persistent incident evidence · privacy-safe support bundles · ConfigTrace integration
 
 [Case study →](https://marcelosofficial-ctrl.github.io/portfolio/projects/crashscope/) · [Repository →](https://github.com/marcelosofficial-ctrl/CrashScope) · [Release →](https://github.com/marcelosofficial-ctrl/CrashScope/releases/tag/v1.2.0)
@@ -160,6 +162,8 @@ Event Log + WER correlation · persistent incident evidence · privacy-safe supp
 Local-media application built around read-only indexing, removable-drive resilience, playback state, Favorites and deterministic media intake.
 
 **219 automated tests · 0 build warnings**
+
+[Public Windows CI, 17 December 2026](https://github.com/marcelosofficial-ctrl/EasyFlix/actions/runs/50095442710): 219 tests passed, 0 failed.
 
 Installer + portable win-x64 artifacts · SHA-256 release checksums
 
