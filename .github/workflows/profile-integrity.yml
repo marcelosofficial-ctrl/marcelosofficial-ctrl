@@ -44,8 +44,11 @@ jobs:
           grep -q '1.0.0 · Public source release · MIT' README.md
           grep -q 'RETRO GAME VISION' README.md
           grep -q 'ExactArtifact 1.0.0' README.md
+          grep -q '50684755754' README.md
           grep -q 'GapTrace 1.0.0' README.md
+          grep -q '50684753854' README.md
           grep -q 'ConfigTrace 1.0.1' README.md
+          grep -q '50684750705' README.md
           grep -q 'MinimalClock 1.0.0' README.md
 
           if grep -Eiq '\bjunior\b' README.md; then
