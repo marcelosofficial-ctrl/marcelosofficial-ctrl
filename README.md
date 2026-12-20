@@ -214,6 +214,8 @@ Source only; no packaged installer yet.
 
 C#/.NET utility for streaming SHA-256, deterministic directory manifests and precise mismatch reporting.
 
+[Public Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ExactArtifact/actions/runs/50684755754): 22 tests passed, 0 failed.
+
 </td>
 <td width="50%" valign="top">
 
@@ -221,6 +223,8 @@ C#/.NET utility for streaming SHA-256, deterministic directory manifests and pre
 <strong>GapTrace 1.0.0</strong>
 
 Go utility for DNS, TCP and HTTP reachability checks with micro-outage evidence.
+
+[Public Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/GapTrace/actions/runs/50684753854): analyze, engine, logcsv and report passed; `go vet` passed.
 
 </td>
 </tr>
@@ -231,6 +235,8 @@ Go utility for DNS, TCP and HTTP reachability checks with micro-outage evidence.
 <strong>ConfigTrace 1.0.1</strong>
 
 Rust tracer for deterministic snapshots, semantic diffs and privacy-aware redaction.
+
+[Public Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ConfigTrace/actions/runs/50684750705): 17 tests passed, 0 failed.
 
 </td>
 <td width="50%" valign="top">
