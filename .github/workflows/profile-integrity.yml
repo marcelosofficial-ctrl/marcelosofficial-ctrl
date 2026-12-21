@@ -42,7 +42,9 @@ jobs:
           grep -q 'Development status only. Not a public release.' README.md
           grep -q 'VEKTORDECK' README.md
           grep -q '1.0.0 · Public source release · MIT' README.md
+          grep -q '44705810995' README.md
           grep -q 'RETRO GAME VISION' README.md
+          grep -q '50706761681' README.md
           grep -q 'ExactArtifact 1.0.0' README.md
           grep -q '50684755754' README.md
           grep -q 'GapTrace 1.0.0' README.md
