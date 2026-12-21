@@ -127,7 +127,8 @@ AI-assisted development<br/>
 <strong>FIELD TESTED</strong><br/>
 <sub>RETRO GAME VISION</sub><br/><br/>
 Vision + provenance<br/>
-<strong>Reproducible validation</strong>
+<strong>Reproducible validation</strong><br/>
+<a href="https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline/actions/runs/50706761681">11 tests passed, 21 December 2026</a>
 </td>
 </tr>
 </table>
