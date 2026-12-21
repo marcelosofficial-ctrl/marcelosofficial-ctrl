@@ -249,6 +249,8 @@ Rust tracer for deterministic snapshots, semantic diffs and privacy-aware redact
 
 Rainmeter utility focused on interface craft, validation and clean packaging.
 
+[Public Windows check, 21 December 2026](https://github.com/marcelosofficial-ctrl/MinimalClock/actions/runs/50924666845): structure validation passed. It checked 3 Rainmeter files. This is not a numbered unit-test suite.
+
 </td>
 </tr>
 </table>
