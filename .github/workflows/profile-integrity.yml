@@ -52,6 +52,7 @@ jobs:
           grep -q 'ConfigTrace 1.0.1' README.md
           grep -q '50684750705' README.md
           grep -q 'MinimalClock 1.0.0' README.md
+          grep -q '50924666845' README.md
 
           if grep -Eiq '\bjunior\b' README.md; then
             echo 'Stale Junior self-label found in README.md'
