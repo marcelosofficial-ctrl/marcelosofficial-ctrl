@@ -16,7 +16,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v7
 
-      - name: Verify profile assets and public links
+      - name: Verify profile assets and evidence
         shell: bash
         run: |
           set -euo pipefail
@@ -28,31 +28,61 @@ jobs:
           grep -q '<svg' assets/profile-banner.svg
           grep -q '<svg' assets/profile-signal.svg
 
-          grep -q 'https://marcelosofficial-ctrl.github.io/portfolio/' README.md
-          grep -q 'https://marcelosofficial-ctrl.github.io/portfolio/resume/software/' README.md
-          grep -q 'https://www.linkedin.com/in/marcelo-ellwanger-10657a435/' README.md
+          grep -Fq 'https://marcelosofficial-ctrl.github.io/portfolio/' README.md
+          grep -Fq 'https://marcelosofficial-ctrl.github.io/portfolio/resume/software/' README.md
+          grep -Fq 'https://www.linkedin.com/in/marcelo-ellwanger-10657a435/' README.md
+          grep -Fq 'Software Engineering · QA / Automation · Technical Systems' README.md
+          grep -Fq 'I turn real-world friction into software that earns trust.' README.md
+          grep -Fq 'crashscope-overview.webp' README.md
+          grep -Fq 'easyflix-home.webp' README.md
+          grep -Fq 'vektordeck-dashboard.webp' README.md
+          if grep -Fq 'easyflix/library.webp' README.md; then
+            echo 'Duplicate EasyFlix library capture found'
+            exit 1
+          fi
 
-          grep -q 'CRASHSCOPE' README.md
-          grep -q '266 / 266 automated .NET tests' README.md
-          grep -q '50098239609' README.md
-          grep -q 'EASYFLIX' README.md
-          grep -q '219 automated tests' README.md
-          grep -q '50095442710' README.md
-          grep -q 'REVDEV' README.md
-          grep -q 'Development status only. Not a public release.' README.md
-          grep -q 'VEKTORDECK' README.md
-          grep -q '1.0.0 · Public source release · MIT' README.md
-          grep -q '44705810995' README.md
-          grep -q 'RETRO GAME VISION' README.md
-          grep -q '50706761681' README.md
-          grep -q 'ExactArtifact 1.0.0' README.md
-          grep -q '50684755754' README.md
-          grep -q 'GapTrace 1.0.0' README.md
-          grep -q '50684753854' README.md
-          grep -q 'ConfigTrace 1.0.1' README.md
-          grep -q '50684750705' README.md
-          grep -q 'MinimalClock 1.0.0' README.md
-          grep -q '50924666845' README.md
+          grep -Fq 'v1.2.0 released' README.md
+          grep -Fq 'v1.3 in development' README.md
+          grep -Fq '266/266 automated .NET tests' README.md
+          grep -Fq '50098239609' README.md
+
+          grep -Fq 'v1.4.0 released' README.md
+          grep -Fq '219/219 automated tests passed' README.md
+          grep -Fq 'zero build warnings' README.md
+          grep -Fq '50095442710' README.md
+
+          grep -Fq 'v1.0.0 public source release' README.md
+          grep -Fq 'no packaged installer' README.md
+          grep -Fq '63 tests passed' README.md
+          grep -Fq '44705810995' README.md
+
+          grep -Fq 'Field-tested private production system' README.md
+          grep -Fq '750+ canonical items' README.md
+          grep -Fq 'synthetic demo data' README.md
+          grep -Fq '11 tests passed' README.md
+          grep -Fq '50706761681' README.md
+
+          grep -Fq 'Active development' README.md
+          grep -Fq 'acceptance pending' README.md
+          grep -Fq 'not released' README.md
+
+          grep -Fq 'ExactArtifact 1.0.0' README.md
+          grep -Fq '22 tests passed' README.md
+          grep -Fq '50684755754' README.md
+          grep -Fq 'ConfigTrace 1.0.1' README.md
+          grep -Fq '17 tests passed' README.md
+          grep -Fq '50684750705' README.md
+          grep -Fq 'GapTrace 1.0.0' README.md
+          grep -Fiq 'package tests and go vet passed' README.md
+          grep -Fq '50684753854' README.md
+          grep -Fq 'MinimalClock 1.0.0' README.md
+          grep -Fq 'three Rainmeter files' README.md
+          grep -Fq '50924666845' README.md
+
+          for heading in '### CrashScope' '### EasyFlix' '### VektorDeck' '### Retro Game Vision' '### RevDev'; do
+            count="$(grep -F -c "$heading" README.md || true)"
+            test "$count" -eq 1
+          done
 
           if grep -Eiq '\bjunior\b' README.md; then
             echo 'Stale Junior self-label found in README.md'
@@ -61,6 +91,11 @@ jobs:
 
           if grep -q 'EasyFLix' README.md; then
             echo 'Incorrect EasyFLix capitalization found in README.md'
+            exit 1
+          fi
+
+          if grep -Fq 'SIGNAL / 147' README.md assets/profile-banner.svg; then
+            echo 'Unexplained SIGNAL / 147 label found'
             exit 1
           fi
 

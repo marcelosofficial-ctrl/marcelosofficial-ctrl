@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Marcelo Ellwanger - Software, Systems, Automation and AI</title>
-  <desc id="desc">Dark MARCELO/LAB banner with acid-lime signal lines, engineering-grid details and restrained editorial typography.</desc>
+  <title id="title">Marcelo Ellwanger - Software Engineering, QA, Automation and Technical Systems</title>
+  <desc id="desc">Dark MARCELO/LAB banner with restrained acid-lime signal lines, engineering-grid details and the positioning line: I turn real-world friction into software that earns trust.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#090b0c"/>
@@ -50,25 +50,15 @@
     <rect x="42" y="42" width="7" height="58" rx="3.5" fill="#d6ff57"/>
     <text x="72" y="73" fill="#d6ff57" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">MARCELO / LAB</text>
     <text x="70" y="143" fill="#f2efe9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="52" font-weight="760" letter-spacing="-1.5">MARCELO ELLWANGER</text>
-    <text x="72" y="182" fill="#aab2b5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="1.2">SOFTWARE · SYSTEMS · AUTOMATION · AI</text>
+    <text x="72" y="182" fill="#aab2b5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.8">SOFTWARE ENGINEERING · QA / AUTOMATION · SYSTEMS</text>
     <text x="72" y="222" fill="#e1e5e3" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">I turn real-world friction into software that earns trust.</text>
 
-    <!-- Instrument readouts sit on quiet plates so the signal remains visible without competing with text. -->
     <g>
       <rect x="60" y="249" width="310" height="51" rx="5" fill="#0a0d0e" fill-opacity="0.90" stroke="#ffffff" stroke-opacity="0.065"/>
       <rect x="60" y="249" width="3" height="51" rx="1.5" fill="#d6ff57" fill-opacity="0.62"/>
       <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" letter-spacing="1.5">
         <text x="78" y="270" fill="#9aa4a7">BUILD / TEST / LEARN / SHIP</text>
         <text x="78" y="290" fill="#737e82">BASED IN JAPAN · REMOTE / GLOBAL</text>
-      </g>
-    </g>
-
-    <g>
-      <rect x="908" y="207" width="170" height="56" rx="5" fill="#0a0d0e" fill-opacity="0.91" stroke="#ffffff" stroke-opacity="0.065"/>
-      <path d="M922 218H948" stroke="#d6ff57" stroke-opacity="0.58"/>
-      <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" letter-spacing="1.5">
-        <text x="922" y="239" fill="#9aa4a7">SYSTEMS / 01</text>
-        <text x="922" y="255" fill="#737e82">SIGNAL / 147</text>
       </g>
     </g>
 
