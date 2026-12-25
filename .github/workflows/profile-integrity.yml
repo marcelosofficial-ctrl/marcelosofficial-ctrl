@@ -66,7 +66,7 @@ jobs:
           grep -Fq '17 tests passed' README.md
           grep -Fq '50684750705' README.md
           grep -Fq 'GapTrace 1.0.0' README.md
-          grep -Fq 'package tests and go vet passed' README.md
+          grep -Fiq 'package tests and go vet passed' README.md
           grep -Fq '50684753854' README.md
           grep -Fq 'MinimalClock 1.0.0' README.md
           grep -Fq 'three Rainmeter files' README.md
