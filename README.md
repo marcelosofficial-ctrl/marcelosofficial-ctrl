@@ -37,6 +37,8 @@ I build practical software for real constraints: Windows diagnostics, local AI t
 
 **v1.2.0 released · v1.3 in development**
 
+<p><a href="https://marcelosofficial-ctrl.github.io/portfolio/projects/crashscope/"><img src="https://marcelosofficial-ctrl.github.io/portfolio/shots/crashscope-overview.webp" alt="CrashScope overview showing live vitals and current workload" width="280" /></a></p>
+
 Local-first Windows crash diagnostics for games, hardware testing and GPU-heavy workloads. Correlates Windows Event Log and Windows Error Reporting evidence, preserves incidents and creates privacy-aware support bundles.
 
 **Evidence:** 266/266 automated .NET tests and the portable smoke check passed in public Windows CI (17 December 2026).
@@ -47,6 +49,8 @@ Local-first Windows crash diagnostics for games, hardware testing and GPU-heavy 
 
 **v1.4.0 released · MIT**
 
+<p><a href="https://marcelosofficial-ctrl.github.io/portfolio/projects/easyflix/"><img src="https://marcelosofficial-ctrl.github.io/portfolio/shots/easyflix-home.webp" alt="EasyFlix home screen with a local media library" width="280" /></a></p>
+
 Windows media application built around read-only indexing, removable-drive resilience, local playback state and deterministic media intake.
 
 **Evidence:** 219/219 automated tests passed; release validation reported zero build warnings (Windows CI, 17 December 2026).
@@ -56,6 +60,8 @@ Windows media application built around read-only indexing, removable-drive resil
 ### VektorDeck — Local AI workstation manager
 
 **v1.0.0 public source release · MIT · no packaged installer**
+
+<p><a href="https://marcelosofficial-ctrl.github.io/portfolio/projects/vektordeck/"><img src="https://marcelosofficial-ctrl.github.io/portfolio/shots/vektordeck-dashboard.webp" alt="VektorDeck dashboard showing machine state and runtime deck" width="280" /></a></p>
 
 A local-first manager for GGUF model discovery, runtime safety, hardware telemetry and explainable launch recommendations.
 
