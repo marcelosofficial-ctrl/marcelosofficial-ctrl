@@ -33,6 +33,13 @@ jobs:
           grep -Fq 'https://www.linkedin.com/in/marcelo-ellwanger-10657a435/' README.md
           grep -Fq 'Software Engineering · QA / Automation · Technical Systems' README.md
           grep -Fq 'I turn real-world friction into software that earns trust.' README.md
+          grep -Fq 'crashscope-overview.webp' README.md
+          grep -Fq 'easyflix-home.webp' README.md
+          grep -Fq 'vektordeck-dashboard.webp' README.md
+          if grep -Fq 'easyflix/library.webp' README.md; then
+            echo 'Duplicate EasyFlix library capture found'
+            exit 1
+          fi
 
           grep -Fq 'v1.2.0 released' README.md
           grep -Fq 'v1.3 in development' README.md
