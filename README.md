@@ -79,7 +79,7 @@ A computer-vision and market-data workflow built around evidence, provenance, un
 
 **Public validation:** 11 tests passed in public CI (21 December 2026).
 
-[Public source](https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline) · [CI evidence](https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline/actions/runs/50706761681)
+[Public source](https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline) · [Case study](https://marcelosofficial-ctrl.github.io/portfolio/projects/reseller-ai/) · [CI evidence](https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline/actions/runs/50706761681)
 
 ### RevDev — Developer infrastructure
 
@@ -95,10 +95,10 @@ This is an in-development case study. No public source repository or downloadabl
 
 ## Focused tools
 
-- **[ExactArtifact 1.0.0](https://github.com/marcelosofficial-ctrl/ExactArtifact)** — C#/.NET SHA-256 integrity checks and deterministic directory manifests. [22 tests passed in Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ExactArtifact/actions/runs/50684755754).
-- **[ConfigTrace 1.0.1](https://github.com/marcelosofficial-ctrl/ConfigTrace)** — Rust configuration snapshots, semantic diffs and privacy-aware redaction. [17 tests passed in Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ConfigTrace/actions/runs/50684750705).
-- **[GapTrace 1.0.0](https://github.com/marcelosofficial-ctrl/GapTrace)** — Go DNS, TCP and HTTP reachability evidence. Package tests and go vet passed in Linux CI; no aggregate test count is published. [CI evidence, 20 December 2026](https://github.com/marcelosofficial-ctrl/GapTrace/actions/runs/50684753854).
-- **[MinimalClock 1.0.0](https://github.com/marcelosofficial-ctrl/MinimalClock)** — Rainmeter desktop clock with a dependency-free browser version. Windows structure validation checked three Rainmeter files; this is not a numbered unit-test suite. [CI evidence, 21 December 2026](https://github.com/marcelosofficial-ctrl/MinimalClock/actions/runs/50924666845).
+- **[ExactArtifact 1.0.0](https://github.com/marcelosofficial-ctrl/ExactArtifact)** — C#/.NET SHA-256 integrity checks and deterministic directory manifests. [22 tests passed in Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ExactArtifact/actions/runs/50684755754). [Case study](https://marcelosofficial-ctrl.github.io/portfolio/projects/exactartifact/).
+- **[ConfigTrace 1.0.1](https://github.com/marcelosofficial-ctrl/ConfigTrace)** — Rust configuration snapshots, semantic diffs and privacy-aware redaction. [17 tests passed in Linux CI, 20 December 2026](https://github.com/marcelosofficial-ctrl/ConfigTrace/actions/runs/50684750705). [Case study](https://marcelosofficial-ctrl.github.io/portfolio/projects/configtrace/).
+- **[GapTrace 1.0.0](https://github.com/marcelosofficial-ctrl/GapTrace)** — Go DNS, TCP and HTTP reachability evidence. Package tests and go vet passed in Linux CI; no aggregate test count is published. [CI evidence, 20 December 2026](https://github.com/marcelosofficial-ctrl/GapTrace/actions/runs/50684753854). [Case study](https://marcelosofficial-ctrl.github.io/portfolio/projects/gaptrace/).
+- **[MinimalClock 1.0.0](https://github.com/marcelosofficial-ctrl/MinimalClock)** — Rainmeter desktop clock with a dependency-free browser version. Windows structure validation checked three Rainmeter files; this is not a numbered unit-test suite. [CI evidence, 21 December 2026](https://github.com/marcelosofficial-ctrl/MinimalClock/actions/runs/50924666845). [Case study](https://marcelosofficial-ctrl.github.io/portfolio/projects/rainmeter-clock/).
 
 ---
 
